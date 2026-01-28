@@ -1,0 +1,14 @@
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+
+# Ignore all dataset files
+*.csv
+*.tsv
+*.json
+*.npy
+*.h5Tuberculosis.zip 
+*.zip
+
